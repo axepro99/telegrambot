@@ -7,14 +7,14 @@
       "datetime_raw": "Mon, Nov 30, 02:45 PM·14:45UTC",
       "datetime_local": "30/11/2026 21:45",
       "impact": "high",
-      "time_to": "in 8m 35s"
+      "time_to": "Locked"
     },
     {
       "name": "EU CPI (YoY) (Nov, prelim)",
       "datetime_raw": "Tue, Dec 1, 10:00 AM·10:00UTC",
       "datetime_local": "01/12/2026 17:00",
       "impact": "high",
-      "time_to": "in 19h 23m"
+      "time_to": "in 19h 19m"
     },
     {
       "name": "US S&P Global Manufacturing PMI (Nov)",
