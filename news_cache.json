@@ -7,14 +7,14 @@
       "datetime_raw": "Mon, Nov 30, 01:00 PM·13:00UTC",
       "datetime_local": "30/11/2026 20:00",
       "impact": "high",
-      "time_to": "in 9h 19m"
+      "time_to": "in 9h 10m"
     },
     {
       "name": "US Chicago PMI (Nov)",
       "datetime_raw": "Mon, Nov 30, 02:45 PM·14:45UTC",
       "datetime_local": "30/11/2026 21:45",
       "impact": "high",
-      "time_to": "in 11h 4m"
+      "time_to": "in 10h 55m"
     },
     {
       "name": "EU CPI (YoY) (Nov, prelim)",
@@ -28,7 +28,7 @@
       "datetime_raw": "Tue, Dec 1, 02:45 PM·14:45UTC",
       "datetime_local": "01/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 1d 11h"
+      "time_to": "in 1d 10h"
     },
     {
       "name": "US ISM Manufacturing PMI (Nov)",
@@ -70,7 +70,7 @@
       "datetime_raw": "Thu, Dec 3, 02:45 PM·14:45UTC",
       "datetime_local": "03/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 3d 11h"
+      "time_to": "in 3d 10h"
     },
     {
       "name": "US ISM Non-Manufacturing Prices (Nov)",
