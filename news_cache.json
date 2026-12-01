@@ -1,5 +1,5 @@
 {
-  "last_news_sent_at": "2026-12-01T19:40:39.185922+07:00",
+  "last_news_sent_at": "2026-12-01T20:20:43.950492+07:00",
   "cache_created_at": "2026-07-30T13:30:49.558279-03:00",
   "events": [
     {
@@ -7,35 +7,35 @@
       "datetime_raw": "Tue, Dec 1, 02:45 PM·14:45UTC",
       "datetime_local": "01/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 1h 43m"
+      "time_to": "in 1h 24m"
     },
     {
       "name": "US ISM Manufacturing PMI (Nov)",
       "datetime_raw": "Tue, Dec 1, 03:00 PM·15:00UTC",
       "datetime_local": "01/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 1h 58m"
+      "time_to": "in 1h 39m"
     },
     {
       "name": "US ISM Manufacturing Prices (Nov)",
       "datetime_raw": "Tue, Dec 1, 03:00 PM·15:00UTC",
       "datetime_local": "01/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 1h 58m"
+      "time_to": "in 1h 39m"
     },
     {
       "name": "US JOLTS Job Openings (Oct)",
       "datetime_raw": "Tue, Dec 1, 03:00 PM·15:00UTC",
       "datetime_local": "01/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 1h 58m"
+      "time_to": "in 1h 39m"
     },
     {
       "name": "US ADP Nonfarm Employment Change (Nov)",
       "datetime_raw": "Wed, Dec 2, 01:15 PM·13:15UTC",
       "datetime_local": "02/12/2026 20:15",
       "impact": "high",
-      "time_to": "in 1d 0h"
+      "time_to": "in 23h 54m"
     },
     {
       "name": "US Crude Oil Inventories",
