@@ -7,49 +7,49 @@
       "datetime_raw": "Tue, Dec 1, 02:45 PM·14:45UTC",
       "datetime_local": "01/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 1h 24m"
+      "time_to": "in 1h 4m"
     },
     {
       "name": "US ISM Manufacturing PMI (Nov)",
       "datetime_raw": "Tue, Dec 1, 03:00 PM·15:00UTC",
       "datetime_local": "01/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 1h 39m"
+      "time_to": "in 1h 19m"
     },
     {
       "name": "US ISM Manufacturing Prices (Nov)",
       "datetime_raw": "Tue, Dec 1, 03:00 PM·15:00UTC",
       "datetime_local": "01/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 1h 39m"
+      "time_to": "in 1h 19m"
     },
     {
       "name": "US JOLTS Job Openings (Oct)",
       "datetime_raw": "Tue, Dec 1, 03:00 PM·15:00UTC",
       "datetime_local": "01/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 1h 39m"
+      "time_to": "in 1h 19m"
     },
     {
       "name": "US ADP Nonfarm Employment Change (Nov)",
       "datetime_raw": "Wed, Dec 2, 01:15 PM·13:15UTC",
       "datetime_local": "02/12/2026 20:15",
       "impact": "high",
-      "time_to": "in 23h 54m"
+      "time_to": "in 23h 34m"
     },
     {
       "name": "US Crude Oil Inventories",
       "datetime_raw": "Wed, Dec 2, 03:30 PM·15:30UTC",
       "datetime_local": "02/12/2026 22:30",
       "impact": "high",
-      "time_to": "in 1d 2h"
+      "time_to": "in 1d 1h"
     },
     {
       "name": "US Initial Jobless Claims",
       "datetime_raw": "Thu, Dec 3, 01:30 PM·13:30UTC",
       "datetime_local": "03/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 2d 0h"
+      "time_to": "in 1d 23h"
     },
     {
       "name": "US S&P Global Services PMI (Nov)",
@@ -77,21 +77,21 @@
       "datetime_raw": "Fri, Dec 4, 01:30 PM·13:30UTC",
       "datetime_local": "04/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 3d 0h"
+      "time_to": "in 2d 23h"
     },
     {
       "name": "US Nonfarm Payrolls (Nov)",
       "datetime_raw": "Fri, Dec 4, 01:30 PM·13:30UTC",
       "datetime_local": "04/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 3d 0h"
+      "time_to": "in 2d 23h"
     },
     {
       "name": "US Unemployment Rate (Nov)",
       "datetime_raw": "Fri, Dec 4, 01:30 PM·13:30UTC",
       "datetime_local": "04/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 3d 0h"
+      "time_to": "in 2d 23h"
     },
     {
       "name": "JP GDP (QoQ) (Q3)",
@@ -105,7 +105,7 @@
       "datetime_raw": "Tue, Dec 8, 03:30 AM·03:30UTC",
       "datetime_local": "08/12/2026 10:30",
       "impact": "high",
-      "time_to": "in 6d 14h"
+      "time_to": "in 6d 13h"
     },
     {
       "name": "NZ RBNZ Interest Rate Decision",
@@ -147,7 +147,7 @@
       "datetime_raw": "Wed, Dec 9, 07:30 PM·19:30UTC",
       "datetime_local": "10/12/2026 02:30",
       "impact": "high",
-      "time_to": "in 8d 6h"
+      "time_to": "in 8d 5h"
     },
     {
       "name": "DE German CPI (MoM) (Nov)",
@@ -161,28 +161,28 @@
       "datetime_raw": "Thu, Dec 10, 08:30 AM·08:30UTC",
       "datetime_local": "10/12/2026 15:30",
       "impact": "high",
-      "time_to": "in 8d 19h"
+      "time_to": "in 8d 18h"
     },
     {
       "name": "US Core CPI (MoM) (Nov)",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 9d 0h"
+      "time_to": "in 8d 23h"
     },
     {
       "name": "US CPI (YoY) (Nov)",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 9d 0h"
+      "time_to": "in 8d 23h"
     },
     {
       "name": "US CPI (MoM) (Nov)",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 9d 0h"
+      "time_to": "in 8d 23h"
     },
     {
       "name": "UK GDP (MoM) (Oct)",
