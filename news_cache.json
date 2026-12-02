@@ -7,28 +7,28 @@
       "datetime_raw": "Thu, Dec 3, 01:30 PM·13:30UTC",
       "datetime_local": "03/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 21h 28m"
+      "time_to": "in 21h 9m"
     },
     {
       "name": "US S&P Global Services PMI (Nov)",
       "datetime_raw": "Thu, Dec 3, 02:45 PM·14:45UTC",
       "datetime_local": "03/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 22h 43m"
+      "time_to": "in 22h 24m"
     },
     {
       "name": "US ISM Non-Manufacturing Prices (Nov)",
       "datetime_raw": "Thu, Dec 3, 03:00 PM·15:00UTC",
       "datetime_local": "03/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 22h 58m"
+      "time_to": "in 22h 39m"
     },
     {
       "name": "US ISM Non-Manufacturing PMI (Nov)",
       "datetime_raw": "Thu, Dec 3, 03:00 PM·15:00UTC",
       "datetime_local": "03/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 22h 58m"
+      "time_to": "in 22h 39m"
     },
     {
       "name": "US Average Hourly Earnings (MoM) (Nov)",
