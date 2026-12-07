@@ -7,14 +7,14 @@
       "datetime_raw": "Mon, Dec 7, 11:50 PM·23:50UTC",
       "datetime_local": "08/12/2026 06:50",
       "impact": "high",
-      "time_to": "in 5h 29m"
+      "time_to": "in 5h 9m"
     },
     {
       "name": "AU RBA Interest Rate Decision (Dec)",
       "datetime_raw": "Tue, Dec 8, 03:30 AM·03:30UTC",
       "datetime_local": "08/12/2026 10:30",
       "impact": "high",
-      "time_to": "in 9h 9m"
+      "time_to": "in 8h 49m"
     },
     {
       "name": "NZ RBNZ Interest Rate Decision",
@@ -56,7 +56,7 @@
       "datetime_raw": "Wed, Dec 9, 07:30 PM·19:30UTC",
       "datetime_local": "10/12/2026 02:30",
       "impact": "high",
-      "time_to": "in 2d 1h"
+      "time_to": "in 2d 0h"
     },
     {
       "name": "DE German CPI (MoM) (Nov)",
@@ -70,28 +70,28 @@
       "datetime_raw": "Thu, Dec 10, 08:30 AM·08:30UTC",
       "datetime_local": "10/12/2026 15:30",
       "impact": "high",
-      "time_to": "in 2d 14h"
+      "time_to": "in 2d 13h"
     },
     {
       "name": "US Core CPI (MoM) (Nov)",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 2d 19h"
+      "time_to": "in 2d 18h"
     },
     {
       "name": "US CPI (YoY) (Nov)",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 2d 19h"
+      "time_to": "in 2d 18h"
     },
     {
       "name": "US CPI (MoM) (Nov)",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 2d 19h"
+      "time_to": "in 2d 18h"
     },
     {
       "name": "UK GDP (MoM) (Oct)",
