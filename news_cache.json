@@ -7,42 +7,42 @@
       "datetime_raw": "Tue, Dec 8, 03:30 AM·03:30UTC",
       "datetime_local": "08/12/2026 10:30",
       "impact": "high",
-      "time_to": "in 1h 49m"
+      "time_to": "in 1h 29m"
     },
     {
       "name": "NZ RBNZ Interest Rate Decision",
       "datetime_raw": "Wed, Dec 9, 01:00 AM·01:00UTC",
       "datetime_local": "09/12/2026 08:00",
       "impact": "high",
-      "time_to": "in 23h 19m"
+      "time_to": "in 22h 59m"
     },
     {
       "name": "CA BoC Interest Rate Decision",
       "datetime_raw": "Wed, Dec 9, 02:45 PM·14:45UTC",
       "datetime_local": "09/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 1d 13h"
+      "time_to": "in 1d 12h"
     },
     {
       "name": "US Existing Home Sales (Nov)",
       "datetime_raw": "Wed, Dec 9, 03:00 PM·15:00UTC",
       "datetime_local": "09/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 1d 13h"
+      "time_to": "in 1d 12h"
     },
     {
       "name": "US Fed Interest Rate Decision",
       "datetime_raw": "Wed, Dec 9, 07:00 PM·19:00UTC",
       "datetime_local": "10/12/2026 02:00",
       "impact": "high",
-      "time_to": "in 1d 17h"
+      "time_to": "in 1d 16h"
     },
     {
       "name": "US FOMC Statement",
       "datetime_raw": "Wed, Dec 9, 07:00 PM·19:00UTC",
       "datetime_local": "10/12/2026 02:00",
       "impact": "high",
-      "time_to": "in 1d 17h"
+      "time_to": "in 1d 16h"
     },
     {
       "name": "US FOMC Press Conference",
@@ -56,7 +56,7 @@
       "datetime_raw": "Thu, Dec 10, 07:00 AM·07:00UTC",
       "datetime_local": "10/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 2d 5h"
+      "time_to": "in 2d 4h"
     },
     {
       "name": "CH SNB Interest Rate Decision (Q4)",
@@ -91,7 +91,7 @@
       "datetime_raw": "Fri, Dec 11, 07:00 AM·07:00UTC",
       "datetime_local": "11/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 3d 5h"
+      "time_to": "in 3d 4h"
     }
   ]
 }
