@@ -7,35 +7,35 @@
       "datetime_raw": "Tue, Dec 8, 06:00 PM·18:00UTC",
       "datetime_local": "09/12/2026 01:00",
       "impact": "high",
-      "time_to": "in 58m 57s"
+      "time_to": "in 39m 22s"
     },
     {
       "name": "NZ RBNZ Interest Rate Decision",
       "datetime_raw": "Wed, Dec 9, 01:00 AM·01:00UTC",
       "datetime_local": "09/12/2026 08:00",
       "impact": "high",
-      "time_to": "in 7h 58m"
+      "time_to": "in 7h 39m"
     },
     {
       "name": "CA BoC Interest Rate Decision",
       "datetime_raw": "Wed, Dec 9, 02:45 PM·14:45UTC",
       "datetime_local": "09/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 21h 43m"
+      "time_to": "in 21h 24m"
     },
     {
       "name": "US Existing Home Sales (Nov)",
       "datetime_raw": "Wed, Dec 9, 03:00 PM·15:00UTC",
       "datetime_local": "09/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 21h 58m"
+      "time_to": "in 21h 39m"
     },
     {
       "name": "US Crude Oil Inventories",
       "datetime_raw": "Wed, Dec 9, 03:30 PM·15:30UTC",
       "datetime_local": "09/12/2026 22:30",
       "impact": "high",
-      "time_to": "in 22h 28m"
+      "time_to": "in 22h 9m"
     },
     {
       "name": "US Fed Interest Rate Decision",
@@ -182,14 +182,14 @@
       "datetime_raw": "Thu, Dec 17, 01:15 PM·13:15UTC",
       "datetime_local": "17/12/2026 20:15",
       "impact": "high",
-      "time_to": "in 8d 20h"
+      "time_to": "in 8d 19h"
     },
     {
       "name": "EU Deposit Facility Rate (Dec)",
       "datetime_raw": "Thu, Dec 17, 01:15 PM·13:15UTC",
       "datetime_local": "17/12/2026 20:15",
       "impact": "high",
-      "time_to": "in 8d 20h"
+      "time_to": "in 8d 19h"
     },
     {
       "name": "US Philadelphia Fed Manufacturing Index (Dec)",
