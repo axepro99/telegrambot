@@ -1,5 +1,5 @@
 {
-  "last_news_sent_at": "2026-12-08T21:57:16.937040+07:00",
+  "last_news_sent_at": "2026-12-08T22:40:44.439133+07:00",
   "cache_created_at": "2026-07-30T13:30:49.558279-03:00",
   "events": [
     {
@@ -7,35 +7,35 @@
       "datetime_raw": "Tue, Dec 8, 06:00 PM·18:00UTC",
       "datetime_local": "09/12/2026 01:00",
       "impact": "high",
-      "time_to": "in 2h 39m"
+      "time_to": "in 2h 19m"
     },
     {
       "name": "NZ RBNZ Interest Rate Decision",
       "datetime_raw": "Wed, Dec 9, 01:00 AM·01:00UTC",
       "datetime_local": "09/12/2026 08:00",
       "impact": "high",
-      "time_to": "in 9h 39m"
+      "time_to": "in 9h 19m"
     },
     {
       "name": "CA BoC Interest Rate Decision",
       "datetime_raw": "Wed, Dec 9, 02:45 PM·14:45UTC",
       "datetime_local": "09/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 23h 24m"
+      "time_to": "in 23h 4m"
     },
     {
       "name": "US Existing Home Sales (Nov)",
       "datetime_raw": "Wed, Dec 9, 03:00 PM·15:00UTC",
       "datetime_local": "09/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 23h 39m"
+      "time_to": "in 23h 19m"
     },
     {
       "name": "US Crude Oil Inventories",
       "datetime_raw": "Wed, Dec 9, 03:30 PM·15:30UTC",
       "datetime_local": "09/12/2026 22:30",
       "impact": "high",
-      "time_to": "in 1d 0h"
+      "time_to": "in 23h 49m"
     },
     {
       "name": "US Fed Interest Rate Decision",
@@ -63,7 +63,7 @@
       "datetime_raw": "Wed, Dec 9, 07:30 PM·19:30UTC",
       "datetime_local": "10/12/2026 02:30",
       "impact": "high",
-      "time_to": "in 1d 4h"
+      "time_to": "in 1d 3h"
     },
     {
       "name": "DE German CPI (MoM) (Nov)",
@@ -77,35 +77,35 @@
       "datetime_raw": "Thu, Dec 10, 08:30 AM·08:30UTC",
       "datetime_local": "10/12/2026 15:30",
       "impact": "high",
-      "time_to": "in 1d 17h"
+      "time_to": "in 1d 16h"
     },
     {
       "name": "US Core CPI (MoM) (Nov)",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 1d 22h"
+      "time_to": "in 1d 21h"
     },
     {
       "name": "US CPI (YoY) (Nov)",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 1d 22h"
+      "time_to": "in 1d 21h"
     },
     {
       "name": "US CPI (MoM) (Nov)",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 1d 22h"
+      "time_to": "in 1d 21h"
     },
     {
       "name": "US Initial Jobless Claims",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 1d 22h"
+      "time_to": "in 1d 21h"
     },
     {
       "name": "US 30-Year Bond Auction",
@@ -126,7 +126,7 @@
       "datetime_raw": "Tue, Dec 15, 01:30 PM·13:30UTC",
       "datetime_local": "15/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 6d 22h"
+      "time_to": "in 6d 21h"
     },
     {
       "name": "UK CPI (YoY) (Nov)",
@@ -140,14 +140,14 @@
       "datetime_raw": "Wed, Dec 16, 01:30 PM·13:30UTC",
       "datetime_local": "16/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 7d 22h"
+      "time_to": "in 7d 21h"
     },
     {
       "name": "US Core Retail Sales (MoM) (Nov)",
       "datetime_raw": "Wed, Dec 16, 01:30 PM·13:30UTC",
       "datetime_local": "16/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 7d 22h"
+      "time_to": "in 7d 21h"
     },
     {
       "name": "US S&P Global Manufacturing PMI (Dec, prelim)",
@@ -196,14 +196,14 @@
       "datetime_raw": "Thu, Dec 17, 01:30 PM·13:30UTC",
       "datetime_local": "17/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 8d 22h"
+      "time_to": "in 8d 21h"
     },
     {
       "name": "US Initial Jobless Claims",
       "datetime_raw": "Thu, Dec 17, 01:30 PM·13:30UTC",
       "datetime_local": "17/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 8d 22h"
+      "time_to": "in 8d 21h"
     },
     {
       "name": "EU ECB Press Conference",
