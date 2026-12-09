@@ -7,56 +7,56 @@
       "datetime_raw": "Wed, Dec 9, 02:45 PM·14:45UTC",
       "datetime_local": "09/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 7h 4m"
+      "time_to": "in 6h 43m"
     },
     {
       "name": "US Existing Home Sales (Nov)",
       "datetime_raw": "Wed, Dec 9, 03:00 PM·15:00UTC",
       "datetime_local": "09/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 7h 19m"
+      "time_to": "in 6h 58m"
     },
     {
       "name": "US Crude Oil Inventories",
       "datetime_raw": "Wed, Dec 9, 03:30 PM·15:30UTC",
       "datetime_local": "09/12/2026 22:30",
       "impact": "high",
-      "time_to": "in 7h 49m"
+      "time_to": "in 7h 28m"
     },
     {
       "name": "US Fed Interest Rate Decision",
       "datetime_raw": "Wed, Dec 9, 07:00 PM·19:00UTC",
       "datetime_local": "10/12/2026 02:00",
       "impact": "high",
-      "time_to": "in 11h 19m"
+      "time_to": "in 10h 58m"
     },
     {
       "name": "US FOMC Statement",
       "datetime_raw": "Wed, Dec 9, 07:00 PM·19:00UTC",
       "datetime_local": "10/12/2026 02:00",
       "impact": "high",
-      "time_to": "in 11h 19m"
+      "time_to": "in 10h 58m"
     },
     {
       "name": "US FOMC Economic Projections",
       "datetime_raw": "Wed, Dec 9, 07:00 PM·19:00UTC",
       "datetime_local": "10/12/2026 02:00",
       "impact": "high",
-      "time_to": "in 11h 19m"
+      "time_to": "in 10h 58m"
     },
     {
       "name": "US FOMC Press Conference",
       "datetime_raw": "Wed, Dec 9, 07:30 PM·19:30UTC",
       "datetime_local": "10/12/2026 02:30",
       "impact": "high",
-      "time_to": "in 11h 49m"
+      "time_to": "in 11h 28m"
     },
     {
       "name": "DE German CPI (MoM) (Nov)",
       "datetime_raw": "Thu, Dec 10, 07:00 AM·07:00UTC",
       "datetime_local": "10/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 23h 19m"
+      "time_to": "in 22h 58m"
     },
     {
       "name": "CH SNB Interest Rate Decision (Q4)",
@@ -98,14 +98,14 @@
       "datetime_raw": "Thu, Dec 10, 06:00 PM·18:00UTC",
       "datetime_local": "11/12/2026 01:00",
       "impact": "high",
-      "time_to": "in 1d 10h"
+      "time_to": "in 1d 9h"
     },
     {
       "name": "UK GDP (MoM) (Oct)",
       "datetime_raw": "Fri, Dec 11, 07:00 AM·07:00UTC",
       "datetime_local": "11/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 1d 23h"
+      "time_to": "in 1d 22h"
     },
     {
       "name": "US PPI (MoM) (Nov)",
@@ -119,7 +119,7 @@
       "datetime_raw": "Wed, Dec 16, 07:00 AM·07:00UTC",
       "datetime_local": "16/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 6d 23h"
+      "time_to": "in 6d 22h"
     },
     {
       "name": "US Retail Sales (MoM) (Nov)",
@@ -140,28 +140,28 @@
       "datetime_raw": "Wed, Dec 16, 02:45 PM·14:45UTC",
       "datetime_local": "16/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 7d 7h"
+      "time_to": "in 7d 6h"
     },
     {
       "name": "US S&P Global Services PMI (Dec, prelim)",
       "datetime_raw": "Wed, Dec 16, 02:45 PM·14:45UTC",
       "datetime_local": "16/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 7d 7h"
+      "time_to": "in 7d 6h"
     },
     {
       "name": "EU CPI (YoY) (Nov)",
       "datetime_raw": "Thu, Dec 17, 10:00 AM·10:00UTC",
       "datetime_local": "17/12/2026 17:00",
       "impact": "high",
-      "time_to": "in 8d 2h"
+      "time_to": "in 8d 1h"
     },
     {
       "name": "UK BoE Interest Rate Decision (Dec)",
       "datetime_raw": "Thu, Dec 17, 12:00 PM·12:00UTC",
       "datetime_local": "17/12/2026 19:00",
       "impact": "high",
-      "time_to": "in 8d 4h"
+      "time_to": "in 8d 3h"
     },
     {
       "name": "EU ECB Interest Rate Decision (Dec)",
@@ -196,14 +196,14 @@
       "datetime_raw": "Thu, Dec 17, 01:45 PM·13:45UTC",
       "datetime_local": "17/12/2026 20:45",
       "impact": "high",
-      "time_to": "in 8d 6h"
+      "time_to": "in 8d 5h"
     },
     {
       "name": "JP BoJ Interest Rate Decision",
       "datetime_raw": "Fri, Dec 18, 03:00 AM·03:00UTC",
       "datetime_local": "18/12/2026 10:00",
       "impact": "high",
-      "time_to": "in 8d 19h"
+      "time_to": "in 8d 18h"
     }
   ]
 }
