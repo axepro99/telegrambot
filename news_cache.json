@@ -7,63 +7,63 @@
       "datetime_raw": "Wed, Dec 9, 02:45 PM·14:45UTC",
       "datetime_local": "09/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 2h 4m"
+      "time_to": "in 2h 1m"
     },
     {
       "name": "US Existing Home Sales (Nov)",
       "datetime_raw": "Wed, Dec 9, 03:00 PM·15:00UTC",
       "datetime_local": "09/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 2h 19m"
+      "time_to": "in 2h 16m"
     },
     {
       "name": "US Crude Oil Inventories",
       "datetime_raw": "Wed, Dec 9, 03:30 PM·15:30UTC",
       "datetime_local": "09/12/2026 22:30",
       "impact": "high",
-      "time_to": "in 2h 49m"
+      "time_to": "in 2h 46m"
     },
     {
       "name": "US Fed Interest Rate Decision",
       "datetime_raw": "Wed, Dec 9, 07:00 PM·19:00UTC",
       "datetime_local": "10/12/2026 02:00",
       "impact": "high",
-      "time_to": "in 6h 19m"
+      "time_to": "in 6h 16m"
     },
     {
       "name": "US FOMC Statement",
       "datetime_raw": "Wed, Dec 9, 07:00 PM·19:00UTC",
       "datetime_local": "10/12/2026 02:00",
       "impact": "high",
-      "time_to": "in 6h 19m"
+      "time_to": "in 6h 16m"
     },
     {
       "name": "US FOMC Economic Projections",
       "datetime_raw": "Wed, Dec 9, 07:00 PM·19:00UTC",
       "datetime_local": "10/12/2026 02:00",
       "impact": "high",
-      "time_to": "in 6h 19m"
+      "time_to": "in 6h 16m"
     },
     {
       "name": "US FOMC Press Conference",
       "datetime_raw": "Wed, Dec 9, 07:30 PM·19:30UTC",
       "datetime_local": "10/12/2026 02:30",
       "impact": "high",
-      "time_to": "in 6h 49m"
+      "time_to": "in 6h 46m"
     },
     {
       "name": "DE German CPI (MoM) (Nov)",
       "datetime_raw": "Thu, Dec 10, 07:00 AM·07:00UTC",
       "datetime_local": "10/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 18h 19m"
+      "time_to": "in 18h 16m"
     },
     {
       "name": "CH SNB Interest Rate Decision (Q4)",
       "datetime_raw": "Thu, Dec 10, 08:30 AM·08:30UTC",
       "datetime_local": "10/12/2026 15:30",
       "impact": "high",
-      "time_to": "in 19h 49m"
+      "time_to": "in 19h 46m"
     },
     {
       "name": "US Core CPI (MoM) (Nov)",
