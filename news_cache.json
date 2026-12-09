@@ -7,49 +7,49 @@
       "datetime_raw": "Wed, Dec 9, 02:45 PM·14:45UTC",
       "datetime_local": "09/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 13h 43m"
+      "time_to": "in 13h 34m"
     },
     {
       "name": "US Existing Home Sales (Nov)",
       "datetime_raw": "Wed, Dec 9, 03:00 PM·15:00UTC",
       "datetime_local": "09/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 13h 58m"
+      "time_to": "in 13h 49m"
     },
     {
       "name": "US Crude Oil Inventories",
       "datetime_raw": "Wed, Dec 9, 03:30 PM·15:30UTC",
       "datetime_local": "09/12/2026 22:30",
       "impact": "high",
-      "time_to": "in 14h 28m"
+      "time_to": "in 14h 19m"
     },
     {
       "name": "US Fed Interest Rate Decision",
       "datetime_raw": "Wed, Dec 9, 07:00 PM·19:00UTC",
       "datetime_local": "10/12/2026 02:00",
       "impact": "high",
-      "time_to": "in 17h 58m"
+      "time_to": "in 17h 49m"
     },
     {
       "name": "US FOMC Statement",
       "datetime_raw": "Wed, Dec 9, 07:00 PM·19:00UTC",
       "datetime_local": "10/12/2026 02:00",
       "impact": "high",
-      "time_to": "in 17h 58m"
+      "time_to": "in 17h 49m"
     },
     {
       "name": "US FOMC Economic Projections",
       "datetime_raw": "Wed, Dec 9, 07:00 PM·19:00UTC",
       "datetime_local": "10/12/2026 02:00",
       "impact": "high",
-      "time_to": "in 17h 58m"
+      "time_to": "in 17h 49m"
     },
     {
       "name": "US FOMC Press Conference",
       "datetime_raw": "Wed, Dec 9, 07:30 PM·19:30UTC",
       "datetime_local": "10/12/2026 02:30",
       "impact": "high",
-      "time_to": "in 18h 28m"
+      "time_to": "in 18h 19m"
     },
     {
       "name": "DE German CPI (MoM) (Nov)",
