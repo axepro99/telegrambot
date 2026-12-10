@@ -7,21 +7,21 @@
       "datetime_raw": "Thu, Dec 10, 06:00 PM·18:00UTC",
       "datetime_local": "11/12/2026 01:00",
       "impact": "high",
-      "time_to": "in 1h 39m"
+      "time_to": "in 1h 19m"
     },
     {
       "name": "UK GDP (MoM) (Oct)",
       "datetime_raw": "Fri, Dec 11, 07:00 AM·07:00UTC",
       "datetime_local": "11/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 14h 39m"
+      "time_to": "in 14h 19m"
     },
     {
       "name": "US PPI (MoM) (Nov)",
       "datetime_raw": "Tue, Dec 15, 01:30 PM·13:30UTC",
       "datetime_local": "15/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 4d 21h"
+      "time_to": "in 4d 20h"
     },
     {
       "name": "UK CPI (YoY) (Nov)",
@@ -35,14 +35,14 @@
       "datetime_raw": "Wed, Dec 16, 01:30 PM·13:30UTC",
       "datetime_local": "16/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 5d 21h"
+      "time_to": "in 5d 20h"
     },
     {
       "name": "US Core Retail Sales (MoM) (Nov)",
       "datetime_raw": "Wed, Dec 16, 01:30 PM·13:30UTC",
       "datetime_local": "16/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 5d 21h"
+      "time_to": "in 5d 20h"
     },
     {
       "name": "US S&P Global Manufacturing PMI (Dec, prelim)",
@@ -91,14 +91,14 @@
       "datetime_raw": "Thu, Dec 17, 01:30 PM·13:30UTC",
       "datetime_local": "17/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 6d 21h"
+      "time_to": "in 6d 20h"
     },
     {
       "name": "US Initial Jobless Claims",
       "datetime_raw": "Thu, Dec 17, 01:30 PM·13:30UTC",
       "datetime_local": "17/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 6d 21h"
+      "time_to": "in 6d 20h"
     },
     {
       "name": "EU ECB Press Conference",
