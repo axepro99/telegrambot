@@ -7,7 +7,7 @@
       "datetime_raw": "Fri, Dec 11, 07:00 AM·07:00UTC",
       "datetime_local": "11/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 12h 3m"
+      "time_to": "in 11h 58m"
     },
     {
       "name": "US PPI (MoM) (Nov)",
@@ -21,7 +21,7 @@
       "datetime_raw": "Wed, Dec 16, 07:00 AM·07:00UTC",
       "datetime_local": "16/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 5d 12h"
+      "time_to": "in 5d 11h"
     },
     {
       "name": "US Retail Sales (MoM) (Nov)",
@@ -56,14 +56,14 @@
       "datetime_raw": "Thu, Dec 17, 10:00 AM·10:00UTC",
       "datetime_local": "17/12/2026 17:00",
       "impact": "high",
-      "time_to": "in 6d 15h"
+      "time_to": "in 6d 14h"
     },
     {
       "name": "UK BoE Interest Rate Decision (Dec)",
       "datetime_raw": "Thu, Dec 17, 12:00 PM·12:00UTC",
       "datetime_local": "17/12/2026 19:00",
       "impact": "high",
-      "time_to": "in 6d 17h"
+      "time_to": "in 6d 16h"
     },
     {
       "name": "EU ECB Interest Rate Decision (Dec)",
@@ -105,7 +105,7 @@
       "datetime_raw": "Fri, Dec 18, 03:00 AM·03:00UTC",
       "datetime_local": "18/12/2026 10:00",
       "impact": "high",
-      "time_to": "in 7d 8h"
+      "time_to": "in 7d 7h"
     }
   ]
 }
