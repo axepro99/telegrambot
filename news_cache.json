@@ -7,49 +7,49 @@
       "datetime_raw": "Thu, Dec 10, 07:00 AM·07:00UTC",
       "datetime_local": "10/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 3h 19m"
+      "time_to": "in 3h 17m"
     },
     {
       "name": "CH SNB Interest Rate Decision (Q4)",
       "datetime_raw": "Thu, Dec 10, 08:30 AM·08:30UTC",
       "datetime_local": "10/12/2026 15:30",
       "impact": "high",
-      "time_to": "in 4h 49m"
+      "time_to": "in 4h 47m"
     },
     {
       "name": "US Core CPI (MoM) (Nov)",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 9h 49m"
+      "time_to": "in 9h 47m"
     },
     {
       "name": "US CPI (YoY) (Nov)",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 9h 49m"
+      "time_to": "in 9h 47m"
     },
     {
       "name": "US CPI (MoM) (Nov)",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 9h 49m"
+      "time_to": "in 9h 47m"
     },
     {
       "name": "US Initial Jobless Claims",
       "datetime_raw": "Thu, Dec 10, 01:30 PM·13:30UTC",
       "datetime_local": "10/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 9h 49m"
+      "time_to": "in 9h 47m"
     },
     {
       "name": "US 30-Year Bond Auction",
       "datetime_raw": "Thu, Dec 10, 06:00 PM·18:00UTC",
       "datetime_local": "11/12/2026 01:00",
       "impact": "high",
-      "time_to": "in 14h 19m"
+      "time_to": "in 14h 17m"
     },
     {
       "name": "UK GDP (MoM) (Oct)",
