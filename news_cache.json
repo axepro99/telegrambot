@@ -7,7 +7,7 @@
       "datetime_raw": "Fri, Dec 11, 07:00 AM·07:00UTC",
       "datetime_local": "11/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 3h 58m"
+      "time_to": "in 3h 39m"
     },
     {
       "name": "US PPI (MoM) (Nov)",
@@ -70,14 +70,14 @@
       "datetime_raw": "Thu, Dec 17, 01:15 PM·13:15UTC",
       "datetime_local": "17/12/2026 20:15",
       "impact": "high",
-      "time_to": "in 6d 10h"
+      "time_to": "in 6d 9h"
     },
     {
       "name": "EU Deposit Facility Rate (Dec)",
       "datetime_raw": "Thu, Dec 17, 01:15 PM·13:15UTC",
       "datetime_local": "17/12/2026 20:15",
       "impact": "high",
-      "time_to": "in 6d 10h"
+      "time_to": "in 6d 9h"
     },
     {
       "name": "US Philadelphia Fed Manufacturing Index (Dec)",
