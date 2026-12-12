@@ -14,7 +14,7 @@
       "datetime_raw": "Wed, Dec 16, 07:00 AM·07:00UTC",
       "datetime_local": "16/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 4d 5h"
+      "time_to": "in 4d 4h"
     },
     {
       "name": "US Retail Sales (MoM) (Nov)",
@@ -35,28 +35,28 @@
       "datetime_raw": "Wed, Dec 16, 02:45 PM·14:45UTC",
       "datetime_local": "16/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 4d 13h"
+      "time_to": "in 4d 12h"
     },
     {
       "name": "US S&P Global Services PMI (Dec, prelim)",
       "datetime_raw": "Wed, Dec 16, 02:45 PM·14:45UTC",
       "datetime_local": "16/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 4d 13h"
+      "time_to": "in 4d 12h"
     },
     {
       "name": "EU CPI (YoY) (Nov)",
       "datetime_raw": "Thu, Dec 17, 10:00 AM·10:00UTC",
       "datetime_local": "17/12/2026 17:00",
       "impact": "high",
-      "time_to": "in 5d 8h"
+      "time_to": "in 5d 7h"
     },
     {
       "name": "UK BoE Interest Rate Decision (Dec)",
       "datetime_raw": "Thu, Dec 17, 12:00 PM·12:00UTC",
       "datetime_local": "17/12/2026 19:00",
       "impact": "high",
-      "time_to": "in 5d 10h"
+      "time_to": "in 5d 9h"
     },
     {
       "name": "EU ECB Interest Rate Decision (Dec)",
@@ -91,14 +91,14 @@
       "datetime_raw": "Thu, Dec 17, 01:45 PM·13:45UTC",
       "datetime_local": "17/12/2026 20:45",
       "impact": "high",
-      "time_to": "in 5d 12h"
+      "time_to": "in 5d 11h"
     },
     {
       "name": "JP BoJ Interest Rate Decision",
       "datetime_raw": "Fri, Dec 18, 03:00 AM·03:00UTC",
       "datetime_local": "18/12/2026 10:00",
       "impact": "high",
-      "time_to": "in 6d 1h"
+      "time_to": "in 6d 0h"
     }
   ]
 }
