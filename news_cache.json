@@ -7,21 +7,21 @@
       "datetime_raw": "Wed, Dec 16, 07:00 AM·07:00UTC",
       "datetime_local": "16/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 16h 59m"
+      "time_to": "in 16h 39m"
     },
     {
       "name": "US Retail Sales (MoM) (Nov)",
       "datetime_raw": "Wed, Dec 16, 01:30 PM·13:30UTC",
       "datetime_local": "16/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 23h 29m"
+      "time_to": "in 23h 9m"
     },
     {
       "name": "US Core Retail Sales (MoM) (Nov)",
       "datetime_raw": "Wed, Dec 16, 01:30 PM·13:30UTC",
       "datetime_local": "16/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 23h 29m"
+      "time_to": "in 23h 9m"
     },
     {
       "name": "US S&P Global Manufacturing PMI (Dec, prelim)",
@@ -63,14 +63,14 @@
       "datetime_raw": "Thu, Dec 17, 01:15 PM·13:15UTC",
       "datetime_local": "17/12/2026 20:15",
       "impact": "high",
-      "time_to": "in 1d 23h"
+      "time_to": "in 1d 22h"
     },
     {
       "name": "EU Deposit Facility Rate (Dec)",
       "datetime_raw": "Thu, Dec 17, 01:15 PM·13:15UTC",
       "datetime_local": "17/12/2026 20:15",
       "impact": "high",
-      "time_to": "in 1d 23h"
+      "time_to": "in 1d 22h"
     },
     {
       "name": "US Philadelphia Fed Manufacturing Index (Dec)",
