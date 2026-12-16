@@ -1,5 +1,5 @@
 {
-  "last_news_sent_at": "2026-12-16T09:40:31.868131+07:00",
+  "last_news_sent_at": "2026-12-16T10:11:37.523744+07:00",
   "cache_created_at": "2026-07-30T13:30:49.558279-03:00",
   "events": [
     {
@@ -7,42 +7,42 @@
       "datetime_raw": "Wed, Dec 16, 07:00 AM·07:00UTC",
       "datetime_local": "16/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 3h 58m"
+      "time_to": "in 3h 48m"
     },
     {
       "name": "US Retail Sales (MoM) (Nov)",
       "datetime_raw": "Wed, Dec 16, 01:30 PM·13:30UTC",
       "datetime_local": "16/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 10h 28m"
+      "time_to": "in 10h 18m"
     },
     {
       "name": "US Core Retail Sales (MoM) (Nov)",
       "datetime_raw": "Wed, Dec 16, 01:30 PM·13:30UTC",
       "datetime_local": "16/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 10h 28m"
+      "time_to": "in 10h 18m"
     },
     {
       "name": "US S&P Global Manufacturing PMI (Dec, prelim)",
       "datetime_raw": "Wed, Dec 16, 02:45 PM·14:45UTC",
       "datetime_local": "16/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 11h 43m"
+      "time_to": "in 11h 33m"
     },
     {
       "name": "US S&P Global Services PMI (Dec, prelim)",
       "datetime_raw": "Wed, Dec 16, 02:45 PM·14:45UTC",
       "datetime_local": "16/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 11h 43m"
+      "time_to": "in 11h 33m"
     },
     {
       "name": "US Crude Oil Inventories",
       "datetime_raw": "Wed, Dec 16, 03:30 PM·15:30UTC",
       "datetime_local": "16/12/2026 22:30",
       "impact": "high",
-      "time_to": "in 12h 28m"
+      "time_to": "in 12h 18m"
     },
     {
       "name": "EU CPI (YoY) (Nov)",
