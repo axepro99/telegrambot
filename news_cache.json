@@ -7,77 +7,77 @@
       "datetime_raw": "Thu, Dec 17, 10:00 AM·10:00UTC",
       "datetime_local": "17/12/2026 17:00",
       "impact": "high",
-      "time_to": "in 3h 19m"
+      "time_to": "in 2h 58m"
     },
     {
       "name": "UK BoE Interest Rate Decision (Dec)",
       "datetime_raw": "Thu, Dec 17, 12:00 PM·12:00UTC",
       "datetime_local": "17/12/2026 19:00",
       "impact": "high",
-      "time_to": "in 5h 19m"
+      "time_to": "in 4h 58m"
     },
     {
       "name": "EU ECB Interest Rate Decision (Dec)",
       "datetime_raw": "Thu, Dec 17, 01:15 PM·13:15UTC",
       "datetime_local": "17/12/2026 20:15",
       "impact": "high",
-      "time_to": "in 6h 34m"
+      "time_to": "in 6h 13m"
     },
     {
       "name": "EU Deposit Facility Rate (Dec)",
       "datetime_raw": "Thu, Dec 17, 01:15 PM·13:15UTC",
       "datetime_local": "17/12/2026 20:15",
       "impact": "high",
-      "time_to": "in 6h 34m"
+      "time_to": "in 6h 13m"
     },
     {
       "name": "US Philadelphia Fed Manufacturing Index (Dec)",
       "datetime_raw": "Thu, Dec 17, 01:30 PM·13:30UTC",
       "datetime_local": "17/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 6h 49m"
+      "time_to": "in 6h 28m"
     },
     {
       "name": "US Initial Jobless Claims",
       "datetime_raw": "Thu, Dec 17, 01:30 PM·13:30UTC",
       "datetime_local": "17/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 6h 49m"
+      "time_to": "in 6h 28m"
     },
     {
       "name": "EU ECB Press Conference",
       "datetime_raw": "Thu, Dec 17, 01:45 PM·13:45UTC",
       "datetime_local": "17/12/2026 20:45",
       "impact": "high",
-      "time_to": "in 7h 4m"
+      "time_to": "in 6h 43m"
     },
     {
       "name": "JP BoJ Interest Rate Decision",
       "datetime_raw": "Fri, Dec 18, 03:00 AM·03:00UTC",
       "datetime_local": "18/12/2026 10:00",
       "impact": "high",
-      "time_to": "in 20h 19m"
+      "time_to": "in 19h 58m"
     },
     {
       "name": "UK GDP (YoY) (Q3)",
       "datetime_raw": "Tue, Dec 22, 07:00 AM·07:00UTC",
       "datetime_local": "22/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 5d 0h"
+      "time_to": "in 4d 23h"
     },
     {
       "name": "UK GDP (QoQ) (Q3)",
       "datetime_raw": "Tue, Dec 22, 07:00 AM·07:00UTC",
       "datetime_local": "22/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 5d 0h"
+      "time_to": "in 4d 23h"
     },
     {
       "name": "US CB Consumer Confidence (Dec)",
       "datetime_raw": "Tue, Dec 22, 03:00 PM·15:00UTC",
       "datetime_local": "22/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 5d 8h"
+      "time_to": "in 5d 7h"
     },
     {
       "name": "US Core PCE Price Index (YoY) (Nov)",
@@ -112,7 +112,7 @@
       "datetime_raw": "Wed, Dec 23, 03:00 PM·15:00UTC",
       "datetime_local": "23/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 6d 8h"
+      "time_to": "in 6d 7h"
     },
     {
       "name": "US Initial Jobless Claims",
