@@ -28,28 +28,28 @@
       "datetime_raw": "Wed, Dec 23, 01:30 PM·13:30UTC",
       "datetime_local": "23/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 2d 22h"
+      "time_to": "in 2d 21h"
     },
     {
       "name": "US Core PCE Price Index (MoM) (Nov)",
       "datetime_raw": "Wed, Dec 23, 01:30 PM·13:30UTC",
       "datetime_local": "23/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 2d 22h"
+      "time_to": "in 2d 21h"
     },
     {
       "name": "US GDP (QoQ) (Q3)",
       "datetime_raw": "Wed, Dec 23, 01:30 PM·13:30UTC",
       "datetime_local": "23/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 2d 22h"
+      "time_to": "in 2d 21h"
     },
     {
       "name": "US Durable Goods Orders (MoM) (Nov, prelim)",
       "datetime_raw": "Wed, Dec 23, 01:30 PM·13:30UTC",
       "datetime_local": "23/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 2d 22h"
+      "time_to": "in 2d 21h"
     },
     {
       "name": "US New Home Sales (Nov)",
@@ -63,7 +63,7 @@
       "datetime_raw": "Thu, Dec 24, 01:30 PM·13:30UTC",
       "datetime_local": "24/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 3d 22h"
+      "time_to": "in 3d 21h"
     }
   ]
 }
