@@ -7,21 +7,21 @@
       "datetime_raw": "Tue, Dec 22, 07:00 AM·07:00UTC",
       "datetime_local": "22/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 1d 9h"
+      "time_to": "in 1d 8h"
     },
     {
       "name": "UK GDP (QoQ) (Q3)",
       "datetime_raw": "Tue, Dec 22, 07:00 AM·07:00UTC",
       "datetime_local": "22/12/2026 14:00",
       "impact": "high",
-      "time_to": "in 1d 9h"
+      "time_to": "in 1d 8h"
     },
     {
       "name": "US CB Consumer Confidence (Dec)",
       "datetime_raw": "Tue, Dec 22, 03:00 PM·15:00UTC",
       "datetime_local": "22/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 1d 17h"
+      "time_to": "in 1d 16h"
     },
     {
       "name": "US Core PCE Price Index (YoY) (Nov)",
@@ -56,7 +56,7 @@
       "datetime_raw": "Wed, Dec 23, 03:00 PM·15:00UTC",
       "datetime_local": "23/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 2d 17h"
+      "time_to": "in 2d 16h"
     },
     {
       "name": "US Initial Jobless Claims",
