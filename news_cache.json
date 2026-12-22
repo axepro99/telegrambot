@@ -7,42 +7,42 @@
       "datetime_raw": "Wed, Dec 23, 01:30 PM·13:30UTC",
       "datetime_local": "23/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 15h 1m"
+      "time_to": "in 14h 49m"
     },
     {
       "name": "US Core PCE Price Index (MoM) (Nov)",
       "datetime_raw": "Wed, Dec 23, 01:30 PM·13:30UTC",
       "datetime_local": "23/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 15h 1m"
+      "time_to": "in 14h 49m"
     },
     {
       "name": "US GDP (QoQ) (Q3)",
       "datetime_raw": "Wed, Dec 23, 01:30 PM·13:30UTC",
       "datetime_local": "23/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 15h 1m"
+      "time_to": "in 14h 49m"
     },
     {
       "name": "US Durable Goods Orders (MoM) (Nov, prelim)",
       "datetime_raw": "Wed, Dec 23, 01:30 PM·13:30UTC",
       "datetime_local": "23/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 15h 1m"
+      "time_to": "in 14h 49m"
     },
     {
       "name": "US New Home Sales (Nov)",
       "datetime_raw": "Wed, Dec 23, 03:00 PM·15:00UTC",
       "datetime_local": "23/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 16h 31m"
+      "time_to": "in 16h 19m"
     },
     {
       "name": "US Initial Jobless Claims",
       "datetime_raw": "Thu, Dec 24, 01:30 PM·13:30UTC",
       "datetime_local": "24/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 1d 15h"
+      "time_to": "in 1d 14h"
     },
     {
       "name": "US Chicago PMI (Dec)",
@@ -56,7 +56,7 @@
       "datetime_raw": "Thu, Dec 31, 01:30 AM·01:30UTC",
       "datetime_local": "31/12/2026 08:30",
       "impact": "high",
-      "time_to": "in 8d 3h"
+      "time_to": "in 8d 2h"
     }
   ]
 }
