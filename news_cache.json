@@ -7,7 +7,7 @@
       "datetime_raw": "Thu, Dec 24, 01:30 PM·13:30UTC",
       "datetime_local": "24/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 21h 9m"
+      "time_to": "in 20h 55m"
     },
     {
       "name": "US Chicago PMI (Dec)",
@@ -21,7 +21,7 @@
       "datetime_raw": "Thu, Dec 31, 01:30 AM·01:30UTC",
       "datetime_local": "31/12/2026 08:30",
       "impact": "high",
-      "time_to": "in 7d 9h"
+      "time_to": "in 7d 8h"
     }
   ]
 }
