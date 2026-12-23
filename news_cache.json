@@ -7,14 +7,14 @@
       "datetime_raw": "Wed, Dec 23, 03:00 PM·15:00UTC",
       "datetime_local": "23/12/2026 22:00",
       "impact": "high",
-      "time_to": "in 39m 21s"
+      "time_to": "in 19m 18s"
     },
     {
       "name": "US Initial Jobless Claims",
       "datetime_raw": "Thu, Dec 24, 01:30 PM·13:30UTC",
       "datetime_local": "24/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 23h 9m"
+      "time_to": "in 22h 49m"
     },
     {
       "name": "US Chicago PMI (Dec)",
@@ -28,7 +28,7 @@
       "datetime_raw": "Thu, Dec 31, 01:30 AM·01:30UTC",
       "datetime_local": "31/12/2026 08:30",
       "impact": "high",
-      "time_to": "in 7d 11h"
+      "time_to": "in 7d 10h"
     }
   ]
 }
