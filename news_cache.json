@@ -14,7 +14,7 @@
       "datetime_raw": "Wed, Dec 30, 03:30 PM·15:30UTC",
       "datetime_local": "30/12/2026 22:30",
       "impact": "high",
-      "time_to": "in 1d 17h"
+      "time_to": "in 1d 16h"
     },
     {
       "name": "US FOMC Meeting Minutes",
@@ -28,14 +28,14 @@
       "datetime_raw": "Thu, Dec 31, 01:30 AM·01:30UTC",
       "datetime_local": "31/12/2026 08:30",
       "impact": "high",
-      "time_to": "in 2d 3h"
+      "time_to": "in 2d 2h"
     },
     {
       "name": "US Initial Jobless Claims",
       "datetime_raw": "Thu, Dec 31, 01:30 PM·13:30UTC",
       "datetime_local": "31/12/2026 20:30",
       "impact": "high",
-      "time_to": "in 2d 15h"
+      "time_to": "in 2d 14h"
     }
   ]
 }
