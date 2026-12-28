@@ -10,6 +10,13 @@
       "time_to": "in 2d 7h"
     },
     {
+      "name": "US FOMC Meeting Minutes",
+      "datetime_raw": "Wed, Dec 30, 07:00 PM·19:00UTC",
+      "datetime_local": "31/12/2026 02:00",
+      "impact": "high",
+      "time_to": "in 2d 11h"
+    },
+    {
       "name": "CN Manufacturing PMI (Dec)",
       "datetime_raw": "Thu, Dec 31, 01:30 AM·01:30UTC",
       "datetime_local": "31/12/2026 08:30",
