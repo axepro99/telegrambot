@@ -7,7 +7,7 @@
       "datetime_raw": "Wed, Dec 30, 02:45 PM·14:45UTC",
       "datetime_local": "30/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 1d 15h"
+      "time_to": "in 1d 14h"
     },
     {
       "name": "US Crude Oil Inventories",
@@ -21,7 +21,7 @@
       "datetime_raw": "Wed, Dec 30, 07:00 PM·19:00UTC",
       "datetime_local": "31/12/2026 02:00",
       "impact": "high",
-      "time_to": "in 1d 19h"
+      "time_to": "in 1d 18h"
     },
     {
       "name": "CN Manufacturing PMI (Dec)",
