@@ -1,5 +1,5 @@
 {
-  "last_news_sent_at": "2026-12-29T22:40:52.581704+07:00",
+  "last_news_sent_at": "2026-12-29T23:20:40.213160+07:00",
   "cache_created_at": "2026-07-30T13:30:49.558279-03:00",
   "events": [
     {
@@ -7,14 +7,14 @@
       "datetime_raw": "Wed, Dec 30, 02:45 PM·14:45UTC",
       "datetime_local": "30/12/2026 21:45",
       "impact": "high",
-      "time_to": "in 22h 43m"
+      "time_to": "in 22h 24m"
     },
     {
       "name": "US Crude Oil Inventories",
       "datetime_raw": "Wed, Dec 30, 03:30 PM·15:30UTC",
       "datetime_local": "30/12/2026 22:30",
       "impact": "high",
-      "time_to": "in 23h 28m"
+      "time_to": "in 23h 9m"
     },
     {
       "name": "US FOMC Meeting Minutes",
